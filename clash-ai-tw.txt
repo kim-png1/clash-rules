@@ -1,0 +1,88 @@
+#!name=Meta + AI 走台湾
+#!desc=Meta 旗下与 AI 软件域名统一走 AI 策略组（台湾家宽）。规则优先于当前配置自己的规则匹配。
+#!author=Lim
+
+[Rule]
+# Meta
+DOMAIN-SUFFIX,meta.ai,AI
+DOMAIN-SUFFIX,muse.ai,AI
+DOMAIN-SUFFIX,meta.com,AI
+DOMAIN-SUFFIX,facebook.com,AI
+DOMAIN-SUFFIX,facebook.net,AI
+DOMAIN-SUFFIX,fbcdn.net,AI
+DOMAIN-SUFFIX,fbsbx.com,AI
+DOMAIN-SUFFIX,fb.com,AI
+DOMAIN-SUFFIX,messenger.com,AI
+DOMAIN-SUFFIX,instagram.com,AI
+DOMAIN-SUFFIX,cdninstagram.com,AI
+DOMAIN-SUFFIX,threads.net,AI
+DOMAIN-SUFFIX,threads.com,AI
+DOMAIN-SUFFIX,whatsapp.net,AI
+DOMAIN-SUFFIX,whatsapp.com,AI
+# OpenAI / ChatGPT / Sora
+DOMAIN-SUFFIX,chatgpt.com,AI
+DOMAIN-SUFFIX,openai.com,AI
+DOMAIN-SUFFIX,oaistatic.com,AI
+DOMAIN-SUFFIX,oaiusercontent.com,AI
+DOMAIN-SUFFIX,sora.com,AI
+# Anthropic / Claude
+DOMAIN-SUFFIX,claude.ai,AI
+DOMAIN-SUFFIX,claude.com,AI
+DOMAIN-SUFFIX,anthropic.com,AI
+# Google AI / Gemini
+DOMAIN-SUFFIX,gemini.google.com,AI
+DOMAIN-SUFFIX,aistudio.google.com,AI
+DOMAIN-SUFFIX,notebooklm.google.com,AI
+DOMAIN-SUFFIX,ai.google.dev,AI
+DOMAIN-SUFFIX,generativelanguage.googleapis.com,AI
+DOMAIN-SUFFIX,labs.google,AI
+# xAI / Grok
+DOMAIN-SUFFIX,grok.com,AI
+DOMAIN-SUFFIX,x.ai,AI
+# Perplexity / Copilot / Mistral / Poe / Manus / Genspark / Qwen
+DOMAIN-SUFFIX,perplexity.ai,AI
+DOMAIN-SUFFIX,pplx.ai,AI
+DOMAIN-SUFFIX,copilot.microsoft.com,AI
+DOMAIN-SUFFIX,mistral.ai,AI
+DOMAIN-SUFFIX,poe.com,AI
+DOMAIN-SUFFIX,manus.im,AI
+DOMAIN-SUFFIX,genspark.ai,AI
+DOMAIN-SUFFIX,qwen.ai,AI
+# AI 编程 / 建站
+DOMAIN-SUFFIX,devin.ai,AI
+DOMAIN-SUFFIX,cognition.ai,AI
+DOMAIN-SUFFIX,cursor.com,AI
+DOMAIN-SUFFIX,cursor.sh,AI
+DOMAIN-SUFFIX,windsurf.com,AI
+DOMAIN-SUFFIX,codeium.com,AI
+DOMAIN-SUFFIX,replit.com,AI
+DOMAIN-SUFFIX,replit.dev,AI
+DOMAIN-SUFFIX,v0.app,AI
+DOMAIN-SUFFIX,v0.dev,AI
+DOMAIN-SUFFIX,lovable.dev,AI
+DOMAIN-SUFFIX,bolt.new,AI
+DOMAIN-SUFFIX,gamma.app,AI
+# AI 图像 / 视频 / 音频
+DOMAIN-SUFFIX,midjourney.com,AI
+DOMAIN-SUFFIX,ideogram.ai,AI
+DOMAIN-SUFFIX,leonardo.ai,AI
+DOMAIN-SUFFIX,runwayml.com,AI
+DOMAIN-SUFFIX,pika.art,AI
+DOMAIN-SUFFIX,lumalabs.ai,AI
+DOMAIN-SUFFIX,elevenlabs.io,AI
+DOMAIN-SUFFIX,suno.com,AI
+DOMAIN-SUFFIX,udio.com,AI
+DOMAIN-SUFFIX,heygen.com,AI
+DOMAIN-SUFFIX,firefly.adobe.com,AI
+# AI 平台 / API / 其他
+DOMAIN-SUFFIX,huggingface.co,AI
+DOMAIN-SUFFIX,hf.co,AI
+DOMAIN-SUFFIX,character.ai,AI
+DOMAIN-SUFFIX,you.com,AI
+DOMAIN-SUFFIX,deepl.com,AI
+DOMAIN-SUFFIX,openrouter.ai,AI
+DOMAIN-SUFFIX,replicate.com,AI
+DOMAIN-SUFFIX,groq.com,AI
+DOMAIN-SUFFIX,together.ai,AI
+DOMAIN-SUFFIX,fireworks.ai,AI
+DOMAIN-SUFFIX,fal.ai,AI
