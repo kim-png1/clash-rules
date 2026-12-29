@@ -1,5 +1,5 @@
-#!name=Meta + AI 走台湾，抖音直连
-#!desc=Meta 旗下与 AI 软件域名走 AI 策略组（台湾家宽）；抖音及字节 CDN 域名走 DIRECT 直连。规则优先于当前配置自己的规则匹配。
+#!name=Meta + AI 走台湾，抖音直连，TikTok 走代理
+#!desc=Meta 旗下与 AI 软件域名走 AI 策略组（台湾家宽）；TikTok 域名走 PROXY；抖音及字节 CDN 域名走 DIRECT 直连。规则优先于当前配置自己的规则匹配。
 #!author=Lim
 
 [Rule]
@@ -86,6 +86,37 @@ DOMAIN-SUFFIX,groq.com,AI
 DOMAIN-SUFFIX,together.ai,AI
 DOMAIN-SUFFIX,fireworks.ai,AI
 DOMAIN-SUFFIX,fal.ai,AI
+# TikTok 走代理（排在抖音直连前面，避免被字节共享域名带去直连）
+DOMAIN-SUFFIX,tiktok.com,PROXY
+DOMAIN-SUFFIX,tiktokv.com,PROXY
+DOMAIN-SUFFIX,tiktokv.eu,PROXY
+DOMAIN-SUFFIX,tiktokv.us,PROXY
+DOMAIN-SUFFIX,tiktokcdn.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn-us.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn-eu.com,PROXY
+DOMAIN-SUFFIX,tiktokvideo.com,PROXY
+DOMAIN-SUFFIX,tiktokapis.com,PROXY
+DOMAIN-SUFFIX,tik-tokapi.com,PROXY
+DOMAIN-SUFFIX,tiktokshop.com,PROXY
+DOMAIN-SUFFIX,tiktokstaticb.com,PROXY
+DOMAIN-SUFFIX,ttwstatic.com,PROXY
+DOMAIN-SUFFIX,ttlivecdn.com,PROXY
+DOMAIN-SUFFIX,ttoverseaus.net,PROXY
+DOMAIN-SUFFIX,musical.ly,PROXY
+DOMAIN-SUFFIX,muscdn.com,PROXY
+DOMAIN-SUFFIX,byteoversea.com,PROXY
+DOMAIN-SUFFIX,byteoversea.net,PROXY
+DOMAIN-SUFFIX,byteintlapi.com,PROXY
+DOMAIN-SUFFIX,bytedapm.com,PROXY
+DOMAIN-SUFFIX,bytegecko-i18n.com,PROXY
+DOMAIN-SUFFIX,ibytedtos.com,PROXY
+DOMAIN-SUFFIX,ibyteimg.com,PROXY
+DOMAIN-SUFFIX,ipstatp.com,PROXY
+DOMAIN-SUFFIX,sgpstatp.com,PROXY
+DOMAIN-SUFFIX,isnssdk.com,PROXY
+DOMAIN-SUFFIX,sgsnssdk.com,PROXY
+DOMAIN-SUFFIX,ctobsnssdk.com,PROXY
+DOMAIN-SUFFIX,tobsnssdk.com,PROXY
 # 抖音直连（含字节视频/图片/CDN/登录域名）
 DOMAIN-SUFFIX,douyin.com,DIRECT
 DOMAIN-SUFFIX,douyinvod.com,DIRECT
@@ -99,7 +130,6 @@ DOMAIN-SUFFIX,douyinpay.com,DIRECT
 DOMAIN-SUFFIX,iesdouyin.com,DIRECT
 DOMAIN-SUFFIX,amemv.com,DIRECT
 DOMAIN-SUFFIX,snssdk.com,DIRECT
-DOMAIN-SUFFIX,isnssdk.com,DIRECT
 DOMAIN-SUFFIX,pstatp.com,DIRECT
 DOMAIN-SUFFIX,byteimg.com,DIRECT
 DOMAIN-SUFFIX,bytedance.com,DIRECT
