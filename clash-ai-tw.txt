@@ -1,5 +1,5 @@
-#!name=Meta + AI 走台湾
-#!desc=Meta 旗下与 AI 软件域名统一走 AI 策略组（台湾家宽）。规则优先于当前配置自己的规则匹配。
+#!name=Meta + AI 走台湾，抖音直连
+#!desc=Meta 旗下与 AI 软件域名走 AI 策略组（台湾家宽）；抖音及字节 CDN 域名走 DIRECT 直连。规则优先于当前配置自己的规则匹配。
 #!author=Lim
 
 [Rule]
@@ -86,3 +86,36 @@ DOMAIN-SUFFIX,groq.com,AI
 DOMAIN-SUFFIX,together.ai,AI
 DOMAIN-SUFFIX,fireworks.ai,AI
 DOMAIN-SUFFIX,fal.ai,AI
+# 抖音直连（含字节视频/图片/CDN/登录域名）
+DOMAIN-SUFFIX,douyin.com,DIRECT
+DOMAIN-SUFFIX,douyinvod.com,DIRECT
+DOMAIN-SUFFIX,idouyinvod.com,DIRECT
+DOMAIN-SUFFIX,douyinpic.com,DIRECT
+DOMAIN-SUFFIX,douyincdn.com,DIRECT
+DOMAIN-SUFFIX,douyinstatic.com,DIRECT
+DOMAIN-SUFFIX,douyinliving.com,DIRECT
+DOMAIN-SUFFIX,douyintv.com,DIRECT
+DOMAIN-SUFFIX,douyinpay.com,DIRECT
+DOMAIN-SUFFIX,iesdouyin.com,DIRECT
+DOMAIN-SUFFIX,amemv.com,DIRECT
+DOMAIN-SUFFIX,snssdk.com,DIRECT
+DOMAIN-SUFFIX,isnssdk.com,DIRECT
+DOMAIN-SUFFIX,pstatp.com,DIRECT
+DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN-SUFFIX,bytedance.com,DIRECT
+DOMAIN-SUFFIX,bytedance.net,DIRECT
+DOMAIN-SUFFIX,zijieapi.com,DIRECT
+DOMAIN-SUFFIX,zjcdn.com,DIRECT
+DOMAIN-SUFFIX,bytecdn.cn,DIRECT
+DOMAIN-SUFFIX,volccdn.com,DIRECT
+DOMAIN-SUFFIX,volcvideo.com,DIRECT
+DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+DOMAIN-SUFFIX,bytegoofy.com,DIRECT
+DOMAIN-SUFFIX,bytetos.com,DIRECT
+DOMAIN-SUFFIX,bytescm.com,DIRECT
+DOMAIN-SUFFIX,byted-static.com,DIRECT
+DOMAIN-SUFFIX,byteacctimg.com,DIRECT
+DOMAIN-SUFFIX,ibytedapm.com,DIRECT
+DOMAIN-SUFFIX,bdurl.net,DIRECT
+DOMAIN-SUFFIX,zjurl.cn,DIRECT
+DOMAIN-SUFFIX,bytecdntp.com,DIRECT
